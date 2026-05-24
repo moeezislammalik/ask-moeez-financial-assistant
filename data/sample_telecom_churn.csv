@@ -1,0 +1,501 @@
+customerID,tenure,MonthlyCharges,Contract,InternetService,Churn
+C0000,4,98.37,One year,DSL,Yes
+C0001,70,68.91,One year,DSL,No
+C0002,30,75.21,Month-to-month,DSL,Yes
+C0003,70,83.88,One year,Fiber optic,No
+C0004,1,109.15,Two year,Fiber optic,Yes
+C0005,20,63.61,Month-to-month,DSL,No
+C0006,13,69.36,Month-to-month,Fiber optic,Yes
+C0007,59,99.13,Two year,Fiber optic,No
+C0008,38,88.18,Month-to-month,Fiber optic,No
+C0009,9,67.06,One year,Fiber optic,Yes
+C0010,30,113.99,Two year,Fiber optic,No
+C0011,47,72.32,One year,No,No
+C0012,10,79.37,Month-to-month,No,Yes
+C0013,60,70.18,Month-to-month,No,No
+C0014,29,95.81,One year,DSL,No
+C0015,5,87.2,Month-to-month,DSL,Yes
+C0016,41,63.51,Month-to-month,No,No
+C0017,34,71.28,One year,No,No
+C0018,55,90.91,Month-to-month,DSL,Yes
+C0019,18,97.93,Two year,DSL,No
+C0020,20,103.24,Two year,Fiber optic,No
+C0021,50,82.17,One year,No,No
+C0022,71,89.43,Month-to-month,No,Yes
+C0023,69,85.04,Month-to-month,Fiber optic,No
+C0024,56,61.33,Month-to-month,No,Yes
+C0025,34,118.73,Two year,No,No
+C0026,39,112.88,Two year,DSL,No
+C0027,21,76.58,Month-to-month,No,No
+C0028,42,96.99,Two year,Fiber optic,No
+C0029,40,85.78,Two year,No,No
+C0030,11,107.94,Two year,No,No
+C0031,17,94.69,One year,DSL,No
+C0032,55,93.57,Month-to-month,No,No
+C0033,40,82.95,One year,Fiber optic,No
+C0034,67,73.06,Month-to-month,DSL,Yes
+C0035,71,64.2,Month-to-month,DSL,Yes
+C0036,8,75.3,One year,Fiber optic,No
+C0037,31,66.14,Month-to-month,No,No
+C0038,61,64.72,Month-to-month,Fiber optic,No
+C0039,13,81.36,Month-to-month,Fiber optic,Yes
+C0040,7,95.3,One year,DSL,No
+C0041,44,87.02,Month-to-month,DSL,Yes
+C0042,58,60.61,Month-to-month,Fiber optic,Yes
+C0043,10,72.73,Month-to-month,No,No
+C0044,70,88.44,Month-to-month,DSL,No
+C0045,63,74.25,Month-to-month,DSL,No
+C0046,1,94.41,Month-to-month,Fiber optic,Yes
+C0047,72,81.47,Month-to-month,DSL,No
+C0048,8,78.17,Month-to-month,No,No
+C0049,7,78.37,Month-to-month,No,Yes
+C0050,66,58.2,Month-to-month,No,Yes
+C0051,31,71.15,Month-to-month,No,No
+C0052,6,79.78,Month-to-month,No,Yes
+C0053,41,107.06,One year,No,No
+C0054,34,70.83,Month-to-month,Fiber optic,No
+C0055,10,65.42,One year,No,No
+C0056,10,99.19,Two year,DSL,No
+C0057,9,114.57,Two year,DSL,No
+C0058,70,83.14,Month-to-month,No,No
+C0059,71,78.47,One year,DSL,No
+C0060,14,84.7,Month-to-month,Fiber optic,Yes
+C0061,44,74.16,One year,Fiber optic,No
+C0062,33,105.74,One year,DSL,No
+C0063,36,66.98,One year,DSL,No
+C0064,34,72.27,One year,No,No
+C0065,2,59.47,Month-to-month,No,No
+C0066,70,76.62,Two year,No,No
+C0067,17,56.67,Month-to-month,DSL,Yes
+C0068,27,105.69,Two year,Fiber optic,No
+C0069,53,108.82,One year,DSL,No
+C0070,23,114.66,Two year,No,Yes
+C0071,53,111.1,Two year,DSL,No
+C0072,14,70.3,Month-to-month,Fiber optic,Yes
+C0073,59,68.99,Month-to-month,DSL,No
+C0074,25,70.94,Month-to-month,DSL,Yes
+C0075,36,90.8,Two year,No,No
+C0076,69,89.9,Two year,Fiber optic,Yes
+C0077,34,56.53,Month-to-month,Fiber optic,No
+C0078,41,84.64,One year,DSL,No
+C0079,25,65.19,Month-to-month,DSL,No
+C0080,69,95.91,One year,No,No
+C0081,47,84.41,One year,Fiber optic,No
+C0082,16,97.39,One year,Fiber optic,No
+C0083,42,83.11,One year,DSL,No
+C0084,49,82.09,Month-to-month,No,No
+C0085,52,89.66,One year,Fiber optic,Yes
+C0086,42,73.6,Month-to-month,DSL,No
+C0087,22,94.65,One year,No,No
+C0088,43,69.2,One year,DSL,No
+C0089,29,101.3,One year,DSL,Yes
+C0090,61,79.45,Month-to-month,Fiber optic,No
+C0091,25,83.73,Month-to-month,Fiber optic,Yes
+C0092,1,90.71,Month-to-month,DSL,No
+C0093,29,72.91,One year,No,No
+C0094,72,76.21,One year,Fiber optic,No
+C0095,60,81.7,Month-to-month,No,No
+C0096,57,79.51,Month-to-month,No,No
+C0097,71,72.84,Month-to-month,Fiber optic,Yes
+C0098,32,102.79,One year,No,No
+C0099,31,77.36,One year,Fiber optic,Yes
+C0100,43,67.79,Month-to-month,DSL,No
+C0101,50,82.76,Month-to-month,DSL,No
+C0102,43,76.7,Month-to-month,DSL,Yes
+C0103,50,115.72,Two year,No,No
+C0104,49,74.08,Month-to-month,Fiber optic,No
+C0105,54,89.22,One year,No,No
+C0106,63,84.87,Two year,DSL,No
+C0107,52,83.97,Month-to-month,DSL,No
+C0108,69,76.21,Two year,No,No
+C0109,11,93.92,One year,Fiber optic,Yes
+C0110,34,70.16,Month-to-month,Fiber optic,Yes
+C0111,49,66.13,Month-to-month,Fiber optic,No
+C0112,11,73.81,Month-to-month,DSL,No
+C0113,45,85.09,Two year,No,Yes
+C0114,4,92.98,Month-to-month,DSL,Yes
+C0115,31,70.68,One year,No,No
+C0116,60,106.48,Two year,DSL,No
+C0117,15,100.0,One year,Fiber optic,Yes
+C0118,4,92.16,Month-to-month,Fiber optic,No
+C0119,26,58.04,Month-to-month,No,No
+C0120,39,89.01,Month-to-month,DSL,No
+C0121,6,80.62,One year,Fiber optic,No
+C0122,44,55.51,Month-to-month,Fiber optic,No
+C0123,47,80.42,Month-to-month,No,No
+C0124,23,84.35,Month-to-month,Fiber optic,No
+C0125,69,99.86,One year,No,No
+C0126,42,103.33,One year,DSL,No
+C0127,58,64.75,Month-to-month,No,No
+C0128,44,66.29,One year,DSL,No
+C0129,46,100.9,One year,No,No
+C0130,36,90.01,One year,DSL,No
+C0131,53,74.54,Month-to-month,No,No
+C0132,63,85.17,One year,Fiber optic,Yes
+C0133,32,67.25,Month-to-month,Fiber optic,No
+C0134,45,84.15,One year,Fiber optic,No
+C0135,59,65.84,Month-to-month,DSL,Yes
+C0136,41,70.38,One year,No,No
+C0137,28,84.54,Month-to-month,No,Yes
+C0138,68,101.86,Two year,DSL,No
+C0139,47,62.18,Month-to-month,No,Yes
+C0140,6,93.97,Month-to-month,No,No
+C0141,63,79.62,Two year,Fiber optic,Yes
+C0142,57,80.33,One year,Fiber optic,No
+C0143,62,80.13,Two year,Fiber optic,Yes
+C0144,7,61.07,Month-to-month,Fiber optic,No
+C0145,32,59.74,Month-to-month,No,No
+C0146,29,99.91,One year,Fiber optic,No
+C0147,55,67.22,Month-to-month,No,No
+C0148,13,117.64,Two year,DSL,No
+C0149,11,61.28,Month-to-month,DSL,Yes
+C0150,53,73.02,Month-to-month,Fiber optic,No
+C0151,37,83.28,Month-to-month,Fiber optic,No
+C0152,30,91.96,Month-to-month,No,No
+C0153,26,84.13,One year,No,No
+C0154,35,88.07,Month-to-month,DSL,Yes
+C0155,37,84.76,One year,Fiber optic,No
+C0156,35,87.52,One year,DSL,No
+C0157,56,98.05,One year,DSL,No
+C0158,3,94.98,Month-to-month,Fiber optic,No
+C0159,23,86.17,One year,Fiber optic,No
+C0160,56,80.39,Month-to-month,DSL,No
+C0161,53,80.0,One year,DSL,No
+C0162,64,66.53,Month-to-month,No,No
+C0163,12,67.58,Month-to-month,Fiber optic,Yes
+C0164,1,104.59,Two year,Fiber optic,No
+C0165,67,69.47,Month-to-month,No,No
+C0166,7,63.14,Month-to-month,Fiber optic,No
+C0167,63,59.86,Month-to-month,No,No
+C0168,21,78.98,One year,Fiber optic,Yes
+C0169,15,73.46,Month-to-month,DSL,Yes
+C0170,38,87.9,One year,Fiber optic,No
+C0171,32,95.56,Two year,DSL,No
+C0172,66,108.58,Two year,DSL,No
+C0173,54,68.6,Month-to-month,Fiber optic,No
+C0174,37,107.67,Two year,No,No
+C0175,63,113.94,Two year,Fiber optic,No
+C0176,71,85.51,Month-to-month,Fiber optic,Yes
+C0177,31,100.73,Two year,Fiber optic,No
+C0178,61,83.21,Month-to-month,Fiber optic,No
+C0179,20,97.29,Two year,No,Yes
+C0180,43,114.14,Two year,Fiber optic,No
+C0181,59,55.61,Month-to-month,No,Yes
+C0182,10,96.13,Two year,Fiber optic,No
+C0183,51,94.24,One year,No,No
+C0184,49,117.94,Two year,Fiber optic,No
+C0185,5,102.79,Two year,No,No
+C0186,30,108.6,Two year,DSL,No
+C0187,13,84.97,One year,DSL,No
+C0188,8,66.73,Month-to-month,DSL,Yes
+C0189,53,77.64,Month-to-month,DSL,No
+C0190,49,79.79,Month-to-month,No,Yes
+C0191,60,80.52,Month-to-month,No,No
+C0192,60,91.05,Month-to-month,DSL,No
+C0193,45,94.51,Month-to-month,Fiber optic,Yes
+C0194,59,103.04,One year,Fiber optic,No
+C0195,14,85.67,Two year,No,No
+C0196,38,55.88,Month-to-month,Fiber optic,No
+C0197,7,91.42,Month-to-month,Fiber optic,No
+C0198,30,92.32,One year,No,No
+C0199,33,82.11,Month-to-month,No,No
+C0200,18,93.27,One year,No,No
+C0201,57,56.33,Month-to-month,DSL,Yes
+C0202,38,68.07,Month-to-month,DSL,Yes
+C0203,70,90.06,Month-to-month,No,Yes
+C0204,22,86.56,Two year,Fiber optic,No
+C0205,38,108.6,Two year,DSL,No
+C0206,10,71.33,One year,No,No
+C0207,51,108.53,One year,Fiber optic,No
+C0208,51,55.56,Month-to-month,Fiber optic,No
+C0209,34,78.38,Month-to-month,Fiber optic,No
+C0210,30,73.86,Month-to-month,No,No
+C0211,29,80.91,Month-to-month,Fiber optic,No
+C0212,39,104.22,Two year,DSL,No
+C0213,39,119.82,Two year,DSL,No
+C0214,18,92.49,Two year,No,No
+C0215,70,83.86,One year,DSL,No
+C0216,13,112.52,Two year,Fiber optic,No
+C0217,48,63.69,Month-to-month,DSL,No
+C0218,13,119.14,Two year,No,No
+C0219,51,66.04,Month-to-month,Fiber optic,No
+C0220,28,80.67,Month-to-month,DSL,No
+C0221,43,64.74,Month-to-month,No,Yes
+C0222,71,63.29,Month-to-month,DSL,Yes
+C0223,19,86.55,Month-to-month,Fiber optic,No
+C0224,19,119.44,Two year,DSL,No
+C0225,4,60.27,Month-to-month,DSL,Yes
+C0226,3,72.84,One year,No,Yes
+C0227,15,84.83,Month-to-month,Fiber optic,No
+C0228,14,85.34,One year,No,No
+C0229,67,67.07,Month-to-month,DSL,No
+C0230,62,88.89,Month-to-month,DSL,No
+C0231,57,68.31,One year,No,Yes
+C0232,17,66.0,Month-to-month,No,No
+C0233,49,109.76,One year,Fiber optic,No
+C0234,56,69.46,One year,No,No
+C0235,71,97.44,One year,Fiber optic,No
+C0236,53,90.25,Two year,Fiber optic,No
+C0237,41,84.2,One year,Fiber optic,No
+C0238,61,78.02,Two year,DSL,No
+C0239,48,87.47,Month-to-month,No,No
+C0240,72,89.83,Two year,Fiber optic,No
+C0241,55,114.06,Two year,Fiber optic,No
+C0242,46,69.66,One year,DSL,No
+C0243,29,103.13,One year,No,No
+C0244,36,77.96,Month-to-month,No,No
+C0245,72,76.18,Two year,No,No
+C0246,24,65.93,Month-to-month,Fiber optic,No
+C0247,24,89.79,Month-to-month,Fiber optic,No
+C0248,4,58.67,Month-to-month,Fiber optic,Yes
+C0249,44,61.3,Month-to-month,Fiber optic,Yes
+C0250,11,104.75,One year,No,Yes
+C0251,11,65.88,Month-to-month,Fiber optic,No
+C0252,54,77.29,One year,DSL,No
+C0253,15,66.33,Month-to-month,Fiber optic,No
+C0254,40,67.04,One year,No,No
+C0255,27,67.06,Month-to-month,DSL,Yes
+C0256,38,79.77,One year,No,Yes
+C0257,17,70.21,Month-to-month,No,No
+C0258,46,68.24,One year,DSL,No
+C0259,59,91.85,Month-to-month,No,No
+C0260,52,83.38,Month-to-month,DSL,Yes
+C0261,42,61.87,Month-to-month,Fiber optic,No
+C0262,47,78.97,Two year,DSL,No
+C0263,52,75.96,Month-to-month,Fiber optic,Yes
+C0264,29,79.99,One year,No,Yes
+C0265,68,87.95,One year,Fiber optic,No
+C0266,19,64.45,Month-to-month,DSL,Yes
+C0267,20,85.41,Month-to-month,DSL,No
+C0268,64,95.88,Two year,No,No
+C0269,42,89.57,Month-to-month,DSL,No
+C0270,61,72.69,Month-to-month,Fiber optic,Yes
+C0271,46,87.83,One year,Fiber optic,No
+C0272,48,88.27,Month-to-month,DSL,Yes
+C0273,65,82.3,One year,No,No
+C0274,58,115.91,Two year,DSL,No
+C0275,61,75.05,Month-to-month,Fiber optic,No
+C0276,44,94.3,Month-to-month,No,Yes
+C0277,32,83.3,Month-to-month,No,No
+C0278,21,81.38,One year,Fiber optic,No
+C0279,44,82.16,Month-to-month,No,Yes
+C0280,9,79.84,One year,Fiber optic,No
+C0281,20,68.33,Month-to-month,DSL,No
+C0282,40,118.55,Two year,Fiber optic,No
+C0283,11,67.38,Month-to-month,Fiber optic,Yes
+C0284,68,79.21,Two year,No,No
+C0285,47,67.35,Month-to-month,Fiber optic,No
+C0286,63,83.64,Two year,DSL,No
+C0287,13,75.31,Month-to-month,No,No
+C0288,5,104.79,Two year,No,No
+C0289,49,61.17,Month-to-month,No,Yes
+C0290,22,97.45,One year,Fiber optic,Yes
+C0291,31,108.63,One year,No,No
+C0292,30,89.03,One year,Fiber optic,No
+C0293,25,91.55,Two year,Fiber optic,No
+C0294,37,100.02,One year,Fiber optic,No
+C0295,26,111.06,Two year,Fiber optic,No
+C0296,62,89.96,Month-to-month,DSL,No
+C0297,67,103.3,One year,DSL,No
+C0298,66,60.89,Month-to-month,DSL,No
+C0299,45,116.87,Two year,Fiber optic,No
+C0300,31,82.38,One year,DSL,Yes
+C0301,13,88.57,Month-to-month,DSL,No
+C0302,37,91.7,Month-to-month,DSL,No
+C0303,61,85.19,One year,DSL,Yes
+C0304,28,88.4,Month-to-month,No,No
+C0305,55,70.0,One year,Fiber optic,No
+C0306,31,71.79,Month-to-month,Fiber optic,No
+C0307,64,78.87,Month-to-month,No,Yes
+C0308,19,78.11,One year,Fiber optic,Yes
+C0309,54,62.49,Month-to-month,No,No
+C0310,9,117.9,Two year,No,No
+C0311,50,104.3,One year,Fiber optic,Yes
+C0312,33,108.63,Two year,DSL,No
+C0313,14,85.86,Month-to-month,Fiber optic,No
+C0314,46,76.84,Month-to-month,DSL,No
+C0315,60,119.14,Two year,DSL,No
+C0316,9,107.22,Two year,DSL,No
+C0317,6,86.64,Month-to-month,Fiber optic,No
+C0318,66,92.92,Two year,Fiber optic,No
+C0319,25,66.44,Month-to-month,DSL,No
+C0320,43,87.29,Two year,Fiber optic,No
+C0321,57,115.26,Two year,DSL,No
+C0322,64,81.53,One year,Fiber optic,No
+C0323,55,78.55,Two year,DSL,No
+C0324,42,69.62,One year,Fiber optic,No
+C0325,55,61.67,Month-to-month,Fiber optic,No
+C0326,46,79.59,Month-to-month,No,No
+C0327,8,78.38,Two year,Fiber optic,No
+C0328,21,107.88,One year,No,Yes
+C0329,57,66.57,One year,No,Yes
+C0330,50,92.98,Month-to-month,DSL,Yes
+C0331,48,81.74,One year,No,No
+C0332,47,70.92,Month-to-month,DSL,No
+C0333,4,108.11,Two year,Fiber optic,No
+C0334,16,86.78,Two year,Fiber optic,No
+C0335,37,82.76,Month-to-month,DSL,No
+C0336,10,73.08,Month-to-month,Fiber optic,No
+C0337,41,105.05,Two year,No,No
+C0338,39,103.31,One year,No,No
+C0339,47,87.89,One year,DSL,Yes
+C0340,31,100.57,One year,No,Yes
+C0341,60,101.16,One year,No,No
+C0342,9,88.92,Two year,No,No
+C0343,53,99.61,One year,DSL,No
+C0344,41,80.69,Month-to-month,No,No
+C0345,17,104.51,One year,No,No
+C0346,17,84.47,One year,DSL,No
+C0347,67,81.89,Two year,Fiber optic,No
+C0348,29,90.57,Two year,Fiber optic,No
+C0349,33,83.83,Two year,Fiber optic,No
+C0350,39,79.58,Month-to-month,No,Yes
+C0351,20,61.85,Month-to-month,No,No
+C0352,6,88.01,Month-to-month,DSL,Yes
+C0353,34,104.3,Two year,Fiber optic,No
+C0354,4,87.41,One year,Fiber optic,No
+C0355,39,86.73,One year,No,No
+C0356,59,57.92,Month-to-month,Fiber optic,Yes
+C0357,60,63.16,Month-to-month,Fiber optic,No
+C0358,41,108.04,Two year,Fiber optic,No
+C0359,48,75.6,Month-to-month,DSL,Yes
+C0360,35,85.23,One year,DSL,Yes
+C0361,50,89.57,Month-to-month,DSL,Yes
+C0362,41,83.54,Two year,No,No
+C0363,40,87.38,One year,Fiber optic,Yes
+C0364,31,74.68,One year,DSL,No
+C0365,61,66.43,Month-to-month,DSL,Yes
+C0366,34,84.1,Month-to-month,Fiber optic,No
+C0367,7,77.81,Month-to-month,No,Yes
+C0368,50,75.17,Month-to-month,Fiber optic,No
+C0369,16,80.79,Two year,Fiber optic,No
+C0370,44,90.1,One year,DSL,No
+C0371,66,71.06,Month-to-month,DSL,Yes
+C0372,43,87.16,Month-to-month,DSL,No
+C0373,66,71.29,One year,Fiber optic,No
+C0374,39,78.75,Month-to-month,No,No
+C0375,39,86.37,One year,Fiber optic,Yes
+C0376,54,91.27,One year,No,No
+C0377,4,101.86,Two year,No,No
+C0378,30,97.46,One year,DSL,No
+C0379,49,71.65,One year,DSL,No
+C0380,15,73.59,One year,Fiber optic,No
+C0381,27,71.42,Month-to-month,Fiber optic,No
+C0382,8,106.76,Two year,No,No
+C0383,62,76.02,Month-to-month,DSL,Yes
+C0384,69,80.4,One year,No,No
+C0385,34,92.45,One year,DSL,No
+C0386,39,63.99,Month-to-month,Fiber optic,No
+C0387,27,96.06,One year,Fiber optic,No
+C0388,36,66.51,Month-to-month,No,No
+C0389,51,87.74,Month-to-month,DSL,No
+C0390,37,93.21,Month-to-month,Fiber optic,Yes
+C0391,62,74.63,One year,Fiber optic,No
+C0392,35,81.18,Two year,No,No
+C0393,7,81.79,Month-to-month,No,Yes
+C0394,13,71.53,Month-to-month,DSL,No
+C0395,18,65.23,One year,DSL,No
+C0396,61,74.1,Month-to-month,Fiber optic,Yes
+C0397,8,91.32,Month-to-month,No,Yes
+C0398,5,91.53,Month-to-month,DSL,Yes
+C0399,5,119.87,Two year,Fiber optic,No
+C0400,38,90.07,Month-to-month,No,Yes
+C0401,43,77.81,One year,No,No
+C0402,18,103.3,One year,DSL,No
+C0403,43,82.31,Two year,Fiber optic,No
+C0404,2,98.15,One year,No,No
+C0405,25,72.9,One year,Fiber optic,No
+C0406,66,89.76,Two year,DSL,No
+C0407,18,74.1,Month-to-month,DSL,No
+C0408,31,72.87,Month-to-month,Fiber optic,Yes
+C0409,2,65.46,Month-to-month,DSL,Yes
+C0410,16,73.62,Month-to-month,No,Yes
+C0411,40,96.06,One year,Fiber optic,No
+C0412,29,63.77,Month-to-month,DSL,Yes
+C0413,48,83.71,One year,Fiber optic,No
+C0414,28,99.28,One year,No,No
+C0415,11,98.65,Two year,Fiber optic,No
+C0416,15,57.47,Month-to-month,No,No
+C0417,69,60.99,Month-to-month,No,Yes
+C0418,27,83.68,Month-to-month,No,No
+C0419,8,73.14,Month-to-month,Fiber optic,Yes
+C0420,72,85.81,One year,No,No
+C0421,33,87.66,Month-to-month,No,No
+C0422,55,68.78,Month-to-month,DSL,Yes
+C0423,9,119.38,Two year,Fiber optic,No
+C0424,18,85.63,Month-to-month,No,No
+C0425,48,119.68,Two year,Fiber optic,No
+C0426,70,60.32,Month-to-month,DSL,No
+C0427,69,70.72,Month-to-month,DSL,Yes
+C0428,3,119.03,Two year,No,No
+C0429,69,82.07,One year,Fiber optic,No
+C0430,36,62.54,Month-to-month,DSL,No
+C0431,54,79.6,Month-to-month,DSL,No
+C0432,9,59.04,Month-to-month,No,Yes
+C0433,7,76.01,One year,Fiber optic,Yes
+C0434,28,85.18,Month-to-month,DSL,No
+C0435,38,75.54,One year,No,No
+C0436,42,64.48,Month-to-month,No,No
+C0437,53,78.52,One year,No,Yes
+C0438,23,103.17,Two year,Fiber optic,No
+C0439,45,92.66,Month-to-month,No,No
+C0440,54,71.33,Month-to-month,DSL,Yes
+C0441,61,75.84,One year,No,No
+C0442,60,91.59,Month-to-month,Fiber optic,No
+C0443,18,82.48,One year,Fiber optic,No
+C0444,58,103.12,One year,No,Yes
+C0445,7,87.08,Two year,No,No
+C0446,10,62.53,Month-to-month,No,No
+C0447,28,86.57,One year,Fiber optic,No
+C0448,2,63.47,Month-to-month,No,Yes
+C0449,62,91.58,Month-to-month,No,No
+C0450,31,77.08,Month-to-month,Fiber optic,No
+C0451,46,78.88,One year,Fiber optic,No
+C0452,61,99.27,One year,DSL,No
+C0453,53,56.83,Month-to-month,No,No
+C0454,34,77.13,Month-to-month,No,No
+C0455,20,62.85,Month-to-month,No,Yes
+C0456,64,99.78,Two year,Fiber optic,No
+C0457,63,93.66,Month-to-month,Fiber optic,No
+C0458,46,72.62,One year,Fiber optic,No
+C0459,70,94.61,Month-to-month,No,No
+C0460,10,92.81,Month-to-month,DSL,No
+C0461,30,57.72,Month-to-month,DSL,Yes
+C0462,48,67.72,One year,No,No
+C0463,63,75.71,Two year,Fiber optic,No
+C0464,68,83.89,Month-to-month,Fiber optic,No
+C0465,56,87.25,Month-to-month,DSL,No
+C0466,68,81.7,Two year,No,No
+C0467,46,65.69,Month-to-month,Fiber optic,Yes
+C0468,59,100.43,Two year,DSL,No
+C0469,11,81.15,Month-to-month,DSL,No
+C0470,49,70.09,Month-to-month,No,No
+C0471,22,58.31,Month-to-month,No,No
+C0472,13,105.27,One year,DSL,No
+C0473,61,65.84,Month-to-month,No,No
+C0474,70,100.36,Two year,Fiber optic,Yes
+C0475,27,78.48,Month-to-month,No,No
+C0476,10,88.47,Two year,No,No
+C0477,50,105.47,Two year,Fiber optic,No
+C0478,18,100.57,One year,DSL,No
+C0479,45,67.42,One year,DSL,No
+C0480,51,93.76,Month-to-month,No,Yes
+C0481,58,74.62,Month-to-month,Fiber optic,Yes
+C0482,49,58.43,Month-to-month,DSL,No
+C0483,11,77.06,One year,No,No
+C0484,50,67.67,Month-to-month,DSL,Yes
+C0485,57,91.2,Two year,DSL,No
+C0486,56,72.95,Month-to-month,Fiber optic,No
+C0487,12,69.16,Month-to-month,No,Yes
+C0488,50,65.56,One year,DSL,No
+C0489,72,105.73,One year,No,No
+C0490,49,72.63,One year,Fiber optic,No
+C0491,9,72.52,One year,Fiber optic,Yes
+C0492,10,81.25,One year,No,No
+C0493,26,85.6,One year,DSL,Yes
+C0494,43,112.87,Two year,Fiber optic,No
+C0495,56,87.62,Month-to-month,No,No
+C0496,42,79.13,Month-to-month,Fiber optic,No
+C0497,51,93.75,Month-to-month,No,Yes
+C0498,32,79.66,One year,Fiber optic,No
+C0499,26,78.69,Month-to-month,No,No

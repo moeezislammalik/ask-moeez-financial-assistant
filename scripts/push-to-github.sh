@@ -19,7 +19,8 @@ if ! "$GH" repo view "$REPO" >/dev/null 2>&1; then
     --push
 else
   git remote remove origin 2>/dev/null || true
-  git remote add origin "https://github.com/${REPO}.git"
+  git remote add origin "https://github.com/${https://github.com/moeezislammalik/ask-moeez-financial-assistant
+}.git"
   git push -u origin main
 fi
 echo "https://github.com/${REPO}"
